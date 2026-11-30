@@ -19,12 +19,19 @@ namespace _03_Interface_Notifiche
 
         public void InviaNotifica(string messaggio, string destinatario)
         {
-            throw new NotImplementedException();
+            Console.WriteLine("****** INVIO MESSAGGIO ******");
+            Console.WriteLine($"Server SMTP: {serverSMTP}:{porta}");
+            Console.WriteLine($"A: {destinatario}");
+            Console.WriteLine($"Messaggio: {messaggio}");
+            //***** Imvio e-Mail *****
+            Console.WriteLine("Email inviata con successo");
         }
 
         public bool VerificaDisponibilita()
         {
-            throw new NotImplementedException();
+            // Simulare la connessione al server
+            Console.WriteLine($"Verifica connessione a {serverSMTP}....\nOK");
+            return true;
         }
     }
 }
