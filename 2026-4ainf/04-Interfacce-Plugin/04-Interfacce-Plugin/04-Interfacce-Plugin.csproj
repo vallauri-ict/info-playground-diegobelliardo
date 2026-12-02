@@ -43,8 +43,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="GestorePlugin.cs" />
     <Compile Include="IPlugin.cs" />
     <Compile Include="PluginCalcolatrice.cs" />
+    <Compile Include="PluginLogger.cs" />
+    <Compile Include="PluginStatistiche.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
